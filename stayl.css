@@ -1,0 +1,19 @@
+.asd{
+    color: blue;
+    background-color: red;
+    width: 400px;
+    height: 100px;
+}
+
+
+#dobro{
+    color: yellow;
+}
+
+ul{
+    background-color: aqua;
+}
+li{
+    font-size: 32px;
+}
+.tesla {background-color: rgb(143, 143, 221); text-align: center; border-radius: 20px; border: 40px; border-color: red;}
